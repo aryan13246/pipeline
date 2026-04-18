@@ -1,0 +1,41 @@
+pipeline {
+agent any
+stages {
+stage('Plan Phase') {
+steps {
+echo 'Hi This is Aryan Patil from SE INFT B2'
+}
+}
+stage('Code Phase') {
+steps {
+input('Do you want to continue?')
+}
+
+}
+stage('Integrate Phase') {
+when {
+not {
+branch "master"
+
+}
+}
+steps {
+echo 'Integration test passed'
+}
+}
+stage('Testing Phase') {
+parallel {
+stage('Unit Test') {
+steps {
+echo 'running unit test'
+}
+}
+stage('Functional Test') {
+steps {
+echo 'running functional test'
+}
+}
+}
+}
+}
+}
