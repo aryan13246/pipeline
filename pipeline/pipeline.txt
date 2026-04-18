@@ -39,3 +39,93 @@ echo 'running functional test'
 }
 }
 }
+
+
+
+
+
+pipeline 2:
+
+
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Initialize') {
+            steps {
+                echo 'Initializing pipeline...'
+            }
+        }
+        stage('Plan') {
+            steps {
+                echo 'Planning the project...'
+            }
+        }
+        stage('Requirement Analysis') {
+            steps {
+                echo 'Analyzing requirements...'
+            }
+        }
+        stage('Design') {
+            steps {
+                echo 'Designing system architecture...'
+            }
+        }
+        stage('Code') {
+            steps {
+                echo 'Writing source code...'
+            }
+        }
+        stage('Build') {
+            steps {
+                echo 'Building the application...'
+            }
+        }
+        stage('Unit Test') {
+            steps {
+                echo 'Running unit tests...'
+            }
+        }
+        stage('Integration Test') {
+            steps {
+                echo 'Running integration tests...'
+            }
+        }
+        stage('Quality Check') {
+            steps {
+                echo 'Performing quality analysis...'
+            }
+        }
+        stage('Security Scan') {
+            steps {
+                echo 'Running security scan...'
+            }
+        }
+        stage('Package') {
+            steps {
+                echo 'Packaging the application...'
+            }
+        }
+        stage('Deploy to Staging') {
+            steps {
+                echo 'Deploying to staging server...'
+            }
+        }
+        stage('User Acceptance Test') {
+            steps {
+                echo 'Running UAT...'
+            }
+        }
+        stage('Deploy to Production') {
+            steps {
+                echo 'Deploying to production...'
+            }
+        }
+        stage('Cleanup') {
+            steps {
+                echo 'Cleaning workspace...'
+            }
+        }
+
+    }
