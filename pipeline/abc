@@ -1,0 +1,30 @@
+pwd
+ls
+ls -l
+ls -a
+cd <dir>
+cd ..
+mkdir <dir>
+rmdir <dir>
+rm <file>
+rm -rf <dir>
+cp <src> <dest>
+mv <src> <dest>
+touch <file>
+cat <file>
+nano <file>
+vi <file>
+head <file>
+tail <file>
+grep "text" <file>
+find . -name <file>
+chmod 755 <file>
+chown user:group <file>
+ps
+ps -ef
+top
+kill <pid>
+df -h
+du -h
+clear
+history
