@@ -2,7 +2,7 @@
 
 
 FROM ubuntu:latest
-LABEL MAINTAINER "Shree Jaswal"
+LABEL MAINTAINER "Aryan Patil"
 RUN apt update -y
 RUN apt install nginx -y
 EXPOSE 80
